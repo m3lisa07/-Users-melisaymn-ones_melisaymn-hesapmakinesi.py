@@ -1,0 +1,31 @@
+
+print("Yapılacak işlemi seçiniz:")
+print("+","\n-","\n*","\n/")
+
+secim=input("seçiminiz nedir? : ")
+sayi1=int(input("ilk sayıyı yazın: "))
+sayi2=int(input("ikinci sayıyı yazın:  "))
+
+if secim=="+":
+    print(sayi1,"+", sayi2, "=",  sayi1+sayi2)
+    
+
+elif secim=="-":
+      print(sayi1,"-", sayi2, "=",  sayi1-sayi2)
+
+elif secim=="*":
+      print(sayi1,"*", sayi2, "=",  sayi1*sayi2)
+
+elif secim=="/":
+      print(sayi1,"*", sayi2, "=",  sayi1*sayi2)
+
+else:
+      print("                               ")
+      print("HATALI İŞLEM TEKRAR DENEYELİM")
+      print("                               ")
+      print("Yapılacak işlemi seçiniz:")
+      print("+","\n-","\n*","\n/")
+
+secim=input("seçiminiz nedir? : ")
+sayi1=int(input("ilk sayıyı yazın: "))
+sayi2=int(input("ikinci sayıyı yazın:  "))
